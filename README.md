@@ -7,7 +7,7 @@ A demo that shows your location on a map and sends it to the server in real time
 Node.js, Express, Socket.IO, Leaflet, OpenStreetMap, browser Geolocation API
 
 ## Features
-
+A
 - Shows your location on a map
 - Updates the location every 10 seconds
 - Sends location to the server over Socket.IO
