@@ -2,6 +2,8 @@
 
 A demo that shows your location on a map and sends it to the server in real time.
 
+## Live Demo (https://rider-live-location-tawny.vercel.app/)
+
 ## Tech stack
 
 Node.js, Express, Socket.IO, Leaflet, OpenStreetMap, browser Geolocation API
